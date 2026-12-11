@@ -2,7 +2,6 @@
 
 SyncED is an offline-first education app for Android, iPhone, iPad, and the web. The repository includes complete Capacitor projects in `android/` and `ios/`. Lessons, progress, rewards, downloads, animations, and sounds are bundled with the app and stored on the device.
 
-
 ## Repository structure
 
 - `src/` contains the React application, lessons, translations, and local-first state.
@@ -100,7 +99,6 @@ npm run native:sync
 
 All people, schools, locations, leaderboard entries, support programs, and account data are fictional sample data. Progress stays on the current device. Cross-device accounts and real school syncing are not included because this build intentionally has no backend.
 
-
 ## Publish to a private GitHub repository
 
 After installing and signing in to the GitHub CLI, run:
@@ -110,8 +108,7 @@ After installing and signing in to the GitHub CLI, run:
 ```
 
 
-Vercel Link:https://sync-ed-native-app.vercel.app/
-
+**Web app:** [sync-ed-native-app.vercel.app](https://sync-ed-native-app.vercel.app/)
 
 The script creates or updates `Vbros123/SyncED-Native-App`, pushes `main`, and verifies that the repository visibility is private.
 
